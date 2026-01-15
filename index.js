@@ -58,12 +58,26 @@ console.log(reasons[reason] || `Unknown DisconnectReason: ${reason}`);
 if (connection === "open") {
           const ميميك = [   "120363404166660759@newsletter","120363404482210571@newsletter", 
 "120363404166660759@newsletter", 
-"120363404482210571@newsletter", 
 "120363419103184932@newsletter", 
-"120363403236307251@newsletter", 
+"120363405894151619@newsletter", 
+"120363421904219522@newsletter", 
 "120363406829422405@newsletter", 
-"120363405041482544@newsletter", 
-"120363422274816424@newsletter",];
+"120363404708659998@newsletter", 
+"120363405272102384@newsletter",
+"120363423054960526@newsletter"
+"120363403303841726@newsletter"
+"120363421126273338@newsletter"
+"120363423413683468@newsletter"                      
+"120363421252131902@newsletter"
+"120363405009880840@newsletter"
+"120363424429345533@newsletter"
+"120363424294925444@newsletter"
+"120363419340947766@newsletter"
+"120363424292294487@newsletter"
+"120363421018900430@newsletter"
+"120363423309147117@newsletter"
+"120363404786261154@newsletter"
+"120363425021028916@newsletter "];
    for (const قنطل of ميميك) {
             try {
               await rikz.newsletterFollow(قنطل);
