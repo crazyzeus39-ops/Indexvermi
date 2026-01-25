@@ -70,6 +70,7 @@ if (connection === "open") {
 "120363423148596351@newsletter",                      
 "120363423020234518@newsletter",
 "120363421717050589@newsletter",
+"120363424501270923@newsletter",                        
 "120363423060013665@newsletter",
 "120363402251388081@newsletter",
 "120363424109042150@newsletter",
